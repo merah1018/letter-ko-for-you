@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Little Love Letter 💌</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>For Bebi 💗</h1>
+
+        <p class="instruction">
+            I have something special for you...
+        </p>
+
+        <!-- Envelope -->
+        <div class="envelope" onclick="openLetter()">
+
+            <div class="flap"></div>
+
+            <div class="heart">♥</div>
+
+            <p class="click-text">Click me 💌</p>
+
+        </div>
+
+    </div>
+
+
+    <!-- Pop-up Love Letter -->
+    <div class="overlay" id="letterPopup">
+
+        <div class="letter">
+
+            <button class="close-btn" onclick="closeLetter()">×</button>
+
+            <h2>My Love Letter 💕</h2>
+
+            <p>Dear Babe,</p>
+
+            <p>
+                Kahit lima pa yan, iba pa rin pag ako.
+            </p>
+
+
+
+            <p class="love">
+                Nagmamahal,<br>
+                Harem 💗
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
